@@ -1,0 +1,43 @@
+[
+    {
+        "name": "Size",
+        "props": [
+            {
+                "name": "width",
+                "typ": "f32",
+                "decimals": 5,
+                "required": true
+            },
+            {
+                "name": "height",
+                "typ": "f32",
+                "decimals": 5,
+                "required": true
+            }
+        ]
+    },
+
+    {
+        "name": "Size3",
+        "props": [
+            {
+                "name": "width",
+                "typ": "f32",
+                "decimals": 5,
+                "required": true
+            },
+            {
+                "name": "height",
+                "typ": "f32",
+                "decimals": 5,
+                "required": true
+            },
+            {
+                "name": "depth",
+                "typ": "f32",
+                "decimals": 5,
+                "required": true
+            }
+        ]
+    }
+]

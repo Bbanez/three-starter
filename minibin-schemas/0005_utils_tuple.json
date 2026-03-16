@@ -1,0 +1,85 @@
+[
+    {
+        "name": "TupleU32",
+        "props": [
+            {
+                "name": "x",
+                "typ": "u32",
+                "required": true
+            },
+            {
+                "name": "y",
+                "typ": "u32",
+                "required": true
+            }
+        ]
+    },
+
+    {
+        "name": "TupleU32F32",
+        "props": [
+            {
+                "name": "x",
+                "typ": "u32",
+                "required": true
+            },
+            {
+                "name": "y",
+                "typ": "f32",
+                "decimals": 5,
+                "required": true
+            }
+        ]
+    },
+
+    {
+        "name": "TupleF32U32",
+        "props": [
+            {
+                "name": "x",
+                "typ": "f32",
+                "decimals": 5,
+                "required": true
+            },
+            {
+                "name": "y",
+                "typ": "u32",
+                "required": true
+            }
+        ]
+    },
+
+    {
+        "name": "TupleF32",
+        "props": [
+            {
+                "name": "x",
+                "typ": "f32",
+                "decimals": 5,
+                "required": true
+            },
+            {
+                "name": "y",
+                "typ": "f32",
+                "decimals": 5,
+                "required": true
+            }
+        ]
+    },
+
+    {
+        "name": "TupleI32",
+        "props": [
+            {
+                "name": "x",
+                "typ": "i32",
+                "required": true
+            },
+            {
+                "name": "y",
+                "typ": "i32",
+                "required": true
+            }
+        ]
+    }
+]

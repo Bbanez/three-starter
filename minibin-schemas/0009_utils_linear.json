@@ -1,0 +1,32 @@
+[
+    {
+        "name": "SimpleLinearFn",
+        "props": [
+            {
+                "name": "start",
+                "typ": "object",
+                "ref": ".Point",
+                "required": true
+            },
+            {
+                "name": "end",
+                "typ": "object",
+                "ref": ".Point",
+                "required": true
+            }
+        ]
+    },
+
+    {
+        "name": "LinearFn",
+        "props": [
+            {
+                "name": "points",
+                "typ": "object",
+                "ref": ".Point",
+                "required": true,
+                "array": true
+            }
+        ]
+    }
+]

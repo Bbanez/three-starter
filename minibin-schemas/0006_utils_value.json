@@ -1,0 +1,35 @@
+[
+    {
+        "name": "ComputedValue",
+        "props": [
+            {
+                "name": "base",
+                "typ": "f32",
+                "decimals": 2,
+                "required": true
+            },
+            {
+                "name": "computed",
+                "typ": "f32",
+                "decimals": 2,
+                "required": true
+            }
+        ]
+    },
+
+    {
+        "name": "ComputedValueU32",
+        "props": [
+            {
+                "name": "base",
+                "typ": "u32",
+                "required": true
+            },
+            {
+                "name": "computed",
+                "typ": "u32",
+                "required": true
+            }
+        ]
+    }
+]

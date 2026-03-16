@@ -1,0 +1,40 @@
+[
+    {
+        "name": "StepFnU32F32",
+        "props": [
+            {
+                "name": "steps",
+                "typ": "object",
+                "ref": ".TupleU32F32",
+                "required": true,
+                "array": true
+            }
+        ]
+    },
+
+    {
+        "name": "StepFnU32",
+        "props": [
+            {
+                "name": "steps",
+                "typ": "object",
+                "ref": ".TupleU32",
+                "required": true,
+                "array": true
+            }
+        ]
+    },
+
+    {
+        "name": "StepFnF32U32",
+        "props": [
+            {
+                "name": "steps",
+                "typ": "object",
+                "ref": ".TupleF32U32",
+                "required": true,
+                "array": true
+            }
+        ]
+    }
+]

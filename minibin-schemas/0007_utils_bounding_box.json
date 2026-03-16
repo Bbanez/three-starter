@@ -1,0 +1,67 @@
+[
+    {
+        "name": "BoundingBox",
+        "props": [
+            {
+                "name": "position",
+                "typ": "object",
+                "ref": ".Point",
+                "required": true
+            },
+            {
+                "name": "size",
+                "typ": "object",
+                "ref": ".Size",
+                "required": true
+            },
+            {
+                "name": "halfSize",
+                "typ": "object",
+                "ref": ".Size",
+                "required": true
+            },
+            {
+                "name": "edges",
+                "typ": "object",
+                "ref": ".Cubic",
+                "required": true
+            }
+        ]
+    },
+
+    {
+        "name": "BoundingBox3D",
+        "props": [
+            {
+                "name": "position",
+                "typ": "object",
+                "ref": ".Point3",
+                "required": true
+            },
+            {
+                "name": "size",
+                "typ": "object",
+                "ref": ".Size3",
+                "required": true
+            },
+            {
+                "name": "halfSize",
+                "typ": "object",
+                "ref": ".Size3",
+                "required": true
+            },
+            {
+                "name": "edgesF",
+                "typ": "object",
+                "ref": ".Cubic",
+                "required": true
+            },
+            {
+                "name": "edgesB",
+                "typ": "object",
+                "ref": ".Cubic",
+                "required": true
+            }
+        ]
+    }
+]

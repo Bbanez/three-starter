@@ -1,0 +1,57 @@
+[
+    {
+        "name": "Cubic",
+        "props": [
+            {
+                "name": "t",
+                "typ": "f32",
+                "decimals": 5,
+                "required": true
+            },
+            {
+                "name": "r",
+                "typ": "f32",
+                "decimals": 5,
+                "required": true
+            },
+            {
+                "name": "b",
+                "typ": "f32",
+                "decimals": 5,
+                "required": true
+            },
+            {
+                "name": "l",
+                "typ": "f32",
+                "decimals": 5,
+                "required": true
+            }
+        ]
+    },
+
+    {
+        "name": "CubicI32",
+        "props": [
+            {
+                "name": "t",
+                "typ": "i32",
+                "required": true
+            },
+            {
+                "name": "r",
+                "typ": "i32",
+                "required": true
+            },
+            {
+                "name": "b",
+                "typ": "i32",
+                "required": true
+            },
+            {
+                "name": "l",
+                "typ": "i32",
+                "required": true
+            }
+        ]
+    }
+]

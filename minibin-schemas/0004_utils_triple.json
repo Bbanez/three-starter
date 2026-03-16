@@ -1,0 +1,46 @@
+[
+    {
+        "name": "TripleU32",
+        "props": [
+            {
+                "name": "x",
+                "typ": "u32",
+                "required": true
+            },
+            {
+                "name": "y",
+                "typ": "u32",
+                "required": true
+            },
+            {
+                "name": "z",
+                "typ": "u32",
+                "required": true
+            }
+        ]
+    },
+
+    {
+        "name": "TripleF32",
+        "props": [
+            {
+                "name": "x",
+                "typ": "f32",
+                "decimals": 5,
+                "required": true
+            },
+            {
+                "name": "y",
+                "typ": "f32",
+                "decimals": 5,
+                "required": true
+            },
+            {
+                "name": "z",
+                "typ": "f32",
+                "decimals": 5,
+                "required": true
+            }
+        ]
+    }
+]

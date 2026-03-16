@@ -1,0 +1,117 @@
+[
+    {
+        "name": "Point",
+        "props": [
+            {
+                "name": "x",
+                "typ": "f32",
+                "decimals": 5,
+                "required": true
+            },
+            {
+                "name": "y",
+                "typ": "f32",
+                "decimals": 5,
+                "required": true
+            }
+        ]
+    },
+
+    {
+        "name": "Point3",
+        "props": [
+            {
+                "name": "x",
+                "typ": "f32",
+                "decimals": 5,
+                "required": true
+            },
+            {
+                "name": "y",
+                "typ": "f32",
+                "decimals": 5,
+                "required": true
+            },
+            {
+                "name": "z",
+                "typ": "f32",
+                "decimals": 5,
+                "required": true
+            }
+        ]
+    },
+
+    {
+        "name": "PointI",
+        "props": [
+            {
+                "name": "x",
+                "typ": "i32",
+                "required": true
+            },
+            {
+                "name": "y",
+                "typ": "i32",
+                "required": true
+            }
+        ]
+    },
+
+    {
+        "name": "PointI3",
+        "props": [
+            {
+                "name": "x",
+                "typ": "i32",
+                "required": true
+            },
+            {
+                "name": "y",
+                "typ": "i32",
+                "required": true
+            },
+            {
+                "name": "z",
+                "typ": "i32",
+                "required": true
+            }
+        ]
+    },
+
+    {
+        "name": "PointU",
+        "props": [
+            {
+                "name": "x",
+                "typ": "u32",
+                "required": true
+            },
+            {
+                "name": "y",
+                "typ": "u32",
+                "required": true
+            }
+        ]
+    },
+
+    {
+        "name": "PointU3",
+        "props": [
+            {
+                "name": "x",
+                "typ": "u32",
+                "required": true
+            },
+            {
+                "name": "y",
+                "typ": "u32",
+                "required": true
+            },
+            {
+                "name": "z",
+                "typ": "u32",
+                "required": true
+            }
+        ]
+    }
+]

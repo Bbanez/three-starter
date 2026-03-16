@@ -1,0 +1,33 @@
+{
+    "compilerOptions": {
+        "target": "ES2023",
+        "useDefineForClassFields": true,
+        "module": "ESNext",
+        "lib": ["ES2023", "DOM", "DOM.Iterable"],
+        "skipLibCheck": true,
+
+        /* Bundler mode */
+        "moduleResolution": "bundler",
+        "allowImportingTsExtensions": true,
+        "verbatimModuleSyntax": true,
+        "moduleDetection": "force",
+        "noEmit": true,
+
+        /* Linting */
+        "strict": true,
+        "noUnusedLocals": true,
+        "noUnusedParameters": true,
+        "erasableSyntaxOnly": true,
+        "noFallthroughCasesInSwitch": true,
+        "noUncheckedSideEffectImports": true,
+        "types": ["vite/client", "vite-plugin-glsl/ext", "node"],
+        "paths": {
+            "@app": ["./src"],
+            "@app/*": ["./src/*"],
+            "@icons/*": ["./src/assets/icons/*"],
+            "@minibin/*": ["./src/minibin/*"],
+            "@shaders/*": ["./src/shaders/*"]
+        }
+    },
+    "include": ["src"]
+}
